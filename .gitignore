@@ -1,0 +1,10 @@
+# Source material (design guide, course sheets): kept locally, out of version control
+*.pdf
+Tupinicode_Fichas_das_Aulas*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

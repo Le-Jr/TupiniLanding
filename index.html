@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tupinicode · Simulações Web: física e química com IA</title>
+  <meta name="description" content="Curso de 20 aulas para o Ensino Fundamental II: modele fenômenos da física e da química, construa simulações com um agente de IA e publique o seu próprio site.">
+  <meta name="theme-color" content="#071A14">
+  <link rel="icon" href="assets/img/favicon.png">
+
+  <!-- WordPress: trocar por wp_enqueue_style() no functions.php -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tupinicode.css">
+</head>
+<body style="margin:0">
+
+<!-- Tudo dentro de .tc-landing: pode virar um template de página no WordPress -->
+<div class="tc-landing" id="topo">
+
+  <!-- ============================== NAV ============================== -->
+  <header class="tc-nav" data-tc-nav>
+    <div class="tc-container tc-nav__inner">
+      <a class="tc-nav__brand" href="#topo" aria-label="Tupinicode, início">
+        <img src="assets/img/tupinicode-icon.png" alt="">
+        <span class="tc-wordmark">TUPINI<b>CODE</b></span>
+      </a>
+      <nav class="tc-nav__links" aria-label="Seções">
+        <a href="#modelar">O curso</a>
+        <a href="#trilha">Trilha</a>
+        <a href="#simulacoes">Simulações</a>
+        <a href="#agente">Método</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a class="tc-btn tc-btn--primary tc-nav__cta" href="#inscricao">Inscrever-se</a>
+      <button class="tc-nav__toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-tc-toggle>&gt;_</button>
+    </div>
+  </header>
+
+  <!-- ============================== HERO ============================== -->
+  <section class="tc-hero">
+    <div class="tc-bg-grid"></div>
+    <div class="tc-container tc-hero__inner">
+      <div>
+        <span class="tc-eyebrow tc-reveal">Simulações Web · Física e Química</span>
+        <h1 class="tc-hero__title tc-reveal" style="--d:.08s">
+          A ciência que você vê <span class="tc-hl">acontecer</span><br>na tela<span class="tc-cursor"></span>
+        </h1>
+        <p class="tc-hero__lead tc-reveal" style="--d:.16s">
+          Em 20 aulas, você aprende a <strong>modelar fenômenos</strong> como queda, pressão e som, a
+          <strong>pilotar um agente de IA</strong> para escrever o código e a <strong>publicar o seu site</strong>
+          com quatro simulações e o seu TCC.
+        </p>
+        <div class="tc-hero__ctas tc-reveal" style="--d:.24s">
+          <a class="tc-btn tc-btn--primary" href="#inscricao"><span class="tc-btn__prompt">&gt;_</span> Quero participar <span class="tc-btn__arrow">→</span></a>
+          <a class="tc-btn tc-btn--ghost" href="#trilha">Ver as 20 aulas</a>
+        </div>
+        <ul class="tc-stats tc-reveal" style="--d:.32s">
+          <li class="tc-stat"><div class="tc-stat__num" data-tc-count="20">20</div><div class="tc-stat__label">aulas com ficha</div></li>
+          <li class="tc-stat"><div class="tc-stat__num" data-tc-count="9">9</div><div class="tc-stat__label">módulos</div></li>
+          <li class="tc-stat"><div class="tc-stat__num" data-tc-count="4">4</div><div class="tc-stat__label">simulações + TCC</div></li>
+          <li class="tc-stat"><div class="tc-stat__num">R$0</div><div class="tc-stat__label">em ferramentas</div></li>
+        </ul>
+      </div>
+
+      <div class="tc-hero__art tc-reveal" style="--d:.2s">
+        <div class="tc-hero__glow"></div>
+        <div class="tc-hero__figure">
+          <img class="tc-hero__logo" src="assets/img/tupinicode-hero.png" alt="Logotipo Tupinicode: computador retrô com um broto na tela, regado por um regador laranja, cercado de folhas">
+          <canvas class="tc-seeds" data-tc-seeds aria-hidden="true"></canvas>
+        </div>
+        <div class="tc-hero__terminal">
+          <div class="tc-term">
+            <div class="tc-term__bar"><i></i><i></i><i></i><span>git-bash · simulacoes</span></div>
+            <div class="tc-term__body" data-tc-typer aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== STACK ============================== -->
+  <div class="tc-marquee" aria-label="Ferramentas do curso">
+    <div class="tc-marquee__track">
+      <span class="tc-marquee__item">OpenCode</span><span class="tc-marquee__item">Next.js</span>
+      <span class="tc-marquee__item">Git + GitHub</span><span class="tc-marquee__item">Vercel</span>
+      <span class="tc-marquee__item">Markdown</span><span class="tc-marquee__item">TypeScript</span>
+      <span class="tc-marquee__item">Vitest</span><span class="tc-marquee__item">Git Bash</span>
+      <span class="tc-marquee__item">VS Code</span><span class="tc-marquee__item">Canvas</span>
+      <span class="tc-marquee__item" aria-hidden="true">OpenCode</span><span class="tc-marquee__item" aria-hidden="true">Next.js</span>
+      <span class="tc-marquee__item" aria-hidden="true">Git + GitHub</span><span class="tc-marquee__item" aria-hidden="true">Vercel</span>
+      <span class="tc-marquee__item" aria-hidden="true">Markdown</span><span class="tc-marquee__item" aria-hidden="true">TypeScript</span>
+      <span class="tc-marquee__item" aria-hidden="true">Vitest</span><span class="tc-marquee__item" aria-hidden="true">Git Bash</span>
+      <span class="tc-marquee__item" aria-hidden="true">VS Code</span><span class="tc-marquee__item" aria-hidden="true">Canvas</span>
+    </div>
+  </div>
+
+  <!-- ============================== MODELAR ============================== -->
+  <section class="tc-section" id="modelar">
+    <div class="tc-container tc-model">
+      <div>
+        <span class="tc-eyebrow tc-reveal">Aula 01 · O porquê</span>
+        <h2 class="tc-section__title tc-reveal">Um modelo é um <em>mapa</em>, não o território</h2>
+        <p class="tc-section__lead tc-reveal">
+          O mapa do metrô não mostra ruas nem prédios, e mesmo assim ninguém se perde. Toda simulação do curso
+          começa assim: olhar um fenômeno e decidir o que importa e o que fica de fora.
+        </p>
+        <div class="tc-model__cols">
+          <div class="tc-model__col tc-reveal"><h4>1 · ELEMENTOS</h4><p>O que existe na tela: partículas, paredes, uma bola, uma mola.</p></div>
+          <div class="tc-model__col tc-reveal" style="--d:.08s"><h4>2 · REGRAS</h4><p>As leis que eles seguem: forças, colisões, gravidade.</p></div>
+          <div class="tc-model__col tc-reveal" style="--d:.16s"><h4>3 · DE FORA</h4><p>Todo modelo tem limites, e cada simulação lista os seus.</p></div>
+        </div>
+        <div class="tc-callout tc-reveal">
+          <span class="tc-callout__tag">&gt;_ A REGRA DE OURO</span>
+          <p>O comportamento deve <strong>surgir das regras</strong>, e não ser desenhado à mão. Se ninguém programou "agora vire líquido" e mesmo assim gelo, água e vapor aparecem, o modelo explica o fenômeno.</p>
+        </div>
+      </div>
+
+      <div class="tc-reveal" style="--d:.1s">
+        <div class="tc-crt">
+          <div class="tc-crt__screen">
+            <div class="tc-crt__hud"><span>bola-quicando.js</span><span data-tc-hud>t = 0,0 s</span></div>
+            <canvas class="tc-crt__canvas" data-tc-bounce aria-label="Simulação interativa de uma bola quicando"></canvas>
+          </div>
+          <div class="tc-crt__controls">
+            <label class="tc-range">gravidade g <output data-tc-out="g">10 m/s²</output>
+              <input type="range" min="2" max="25" step="1" value="10" data-tc-in="g">
+            </label>
+            <label class="tc-range">perda no quique <output data-tc-out="loss">25%</output>
+              <input type="range" min="0" max="60" step="5" value="25" data-tc-in="loss">
+            </label>
+            <button class="tc-crt__btn" type="button" data-tc-drop>Soltar ↺</button>
+          </div>
+        </div>
+        <div class="tc-term tc-crt__code">
+          <div class="tc-term__bar"><i></i><i></i><i></i><span>step.js · as duas linhas de todas as simulações</span></div>
+          <div class="tc-term__body" style="min-height:0"><span class="c-k">velocity</span> += acceleration * dt; <span class="c-c">// dt = time step</span>
+<span class="c-k">position</span> += velocity * dt;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CICLO ============================== -->
+  <section class="tc-section tc-cycle" id="ciclo">
+    <div class="tc-container">
+      <div class="tc-section__head">
+        <span class="tc-eyebrow tc-reveal">O método</span>
+        <h2 class="tc-section__title tc-reveal">Um ciclo, repetido <em>seis vezes</em></h2>
+        <p class="tc-section__lead tc-reveal">Cinco vezes com ajuda e uma sozinho, no TCC. Da teoria ao link no ar, cada simulação passa pelas mesmas etapas.</p>
+      </div>
+      <ol class="tc-cycle__track" data-tc-cycle>
+        <li class="tc-step tc-reveal"><div class="tc-step__node">01</div><div class="tc-step__name">teoria</div><div class="tc-step__desc">O resumo do fenômeno</div></li>
+        <li class="tc-step tc-reveal" style="--d:.05s"><div class="tc-step__node">02</div><div class="tc-step__name">spec.md</div><div class="tc-step__desc">As seis seções da modelagem</div></li>
+        <li class="tc-step tc-reveal" style="--d:.1s"><div class="tc-step__node">03</div><div class="tc-step__name">plan</div><div class="tc-step__desc">O agente propõe, você revisa</div></li>
+        <li class="tc-step tc-reveal" style="--d:.15s"><div class="tc-step__node">04</div><div class="tc-step__name">build</div><div class="tc-step__desc">O código nasce da spec</div></li>
+        <li class="tc-step tc-reveal" style="--d:.2s"><div class="tc-step__node">05</div><div class="tc-step__name">testes</div><div class="tc-step__desc">O computador confere a física</div></li>
+        <li class="tc-step tc-reveal" style="--d:.25s"><div class="tc-step__node">06</div><div class="tc-step__name">commit</div><div class="tc-step__desc">Uma foto do que funciona</div></li>
+        <li class="tc-step tc-reveal" style="--d:.3s"><div class="tc-step__node">07</div><div class="tc-step__name">push</div><div class="tc-step__desc">O código vai pro GitHub</div></li>
+        <li class="tc-step tc-reveal" style="--d:.35s"><div class="tc-step__node">08</div><div class="tc-step__name">deploy</div><div class="tc-step__desc">O link abre em qualquer celular</div></li>
+      </ol>
+      <p class="tc-cycle__note tc-reveal">
+        <span><b>›</b> Código, commits e specs em inglês, como no mercado</span>
+        <span><b>›</b> Explicações e textos da tela em português</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================== TRILHA ============================== -->
+  <section class="tc-section" id="trilha">
+    <div class="tc-container">
+      <div class="tc-section__head">
+        <span class="tc-eyebrow tc-reveal">A trilha</span>
+        <h2 class="tc-section__title tc-reveal">9 módulos. 20 aulas. <em>Uma entrega</em> em cada uma.</h2>
+        <p class="tc-section__lead tc-reveal">Cada aula tem a sua ficha: o que você vai aprender, o que entrega no fim e o que precisa ter antes. No final, a lista de entregas vira o seu portfólio.</p>
+      </div>
+
+      <div class="tc-trail" data-tc-tabs>
+        <div class="tc-trail__nav tc-reveal" role="tablist" aria-label="Módulos do curso">
+          <button class="tc-trail__tab is-active" role="tab" aria-selected="true" data-tc-tab="m0"><span>00</span>Abertura</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m1"><span>01</span>Fundamentos de IA</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m2"><span>02</span>Preparando a máquina</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m3"><span>03</span>Git e GitHub</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m4"><span>04</span>Markdown e contexto</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m5"><span>05</span>Web e framework</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m6"><span>06</span>OpenCode na prática</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m7"><span>07</span>As simulações</button>
+          <button class="tc-trail__tab" role="tab" aria-selected="false" data-tc-tab="m8"><span>08</span>TCC</button>
+        </div>
+
+        <div>
+          <!-- M00 -->
+          <div class="tc-trail__panel is-active" role="tabpanel" data-tc-panel="m0">
+            <div class="tc-trail__panelhead"><h3>Abertura: o porquê</h3><p>Antes do caminho, o destino.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 01</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Modelar o mundo</h4><p class="tc-lesson__sub">Ver as simulações prontas, entender o que é um modelo e calcular uma queda à mão, passo a passo.</p></div>
+                <div class="tc-lesson__num">01</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Entender o que é um modelo e calcular uma simulação à mão</dd></div>
+                  <div><dt>Entrega</dt><dd>Sua simulação favorita + uma previsão sobre ela</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Só curiosidade</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <!-- M01 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m1">
+            <div class="tc-trail__panelhead"><h3>Fundamentos de IA</h3><p>IAs, LLMs e agentes.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 02·03</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Como pensa uma IA</h4><p class="tc-lesson__sub">Por dentro de um LLM, o que transforma um chat em agente e como escolher (e usar) um bem.</p></div>
+                <div class="tc-lesson__num">02</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Entender tokens, contexto e o ciclo de um agente</dd></div>
+                  <div><dt>Entrega</dt><dd>Exercícios "próxima palavra" e "chat ou agente?"</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Nada instalado ainda</dd></div>
+                </dl>
+                <div class="tc-lesson__code"><span class="c-c">// "A água ferve a 100 …"</span>
+graus  ████████████████████ 91%
+°C     ██                    7%
+metros ▏                     0,1%</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- M02 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m2">
+            <div class="tc-trail__panelhead"><h3>Preparando a máquina</h3><p>Terminal sem medo.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 04</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Montando a oficina</h4><p class="tc-lesson__sub">Quatro programas, cada um com um papel. Instalar na ordem certa evita 90% dos problemas.</p></div>
+                <div class="tc-lesson__num">04</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Instalar e conferir Git, VS Code, Node e OpenCode</dd></div>
+                  <div><dt>Entrega</dt><dd>Git Bash e VS Code abrindo + versões anotadas</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Um computador Windows e um responsável por perto</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 05</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Falando com o computador</h4><p class="tc-lesson__sub">O terminal parece difícil porque é só texto. Mas todo comando segue a mesma gramática, e você só precisa de uma dúzia deles.</p></div>
+                <div class="tc-lesson__num">05</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Ler e escrever comandos, navegar e organizar pastas</dd></div>
+                  <div><dt>Entrega</dt><dd>Pasta projetos/ criada pelo terminal + print das versões</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Git Bash instalado (ficha 04)</dd></div>
+                </dl>
+                <div class="tc-lesson__code">$ ls -la projetos   <span class="c-c"># comando · opções · argumento</span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- M03 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m3">
+            <div class="tc-trail__panelhead"><h3>Git e GitHub</h3><p>Fotos do projeto, inclusive quando a IA quebra algo.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 06</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">A máquina do tempo do código</h4><p class="tc-lesson__sub">O Git guarda fotos do seu projeto. Entender as três áreas por onde uma mudança passa é o que faz o Git deixar de ser mágica.</p></div>
+                <div class="tc-lesson__num">06</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Entender as 3 áreas do Git e escrever commits no padrão</dd></div>
+                  <div><dt>Entrega</dt><dd>Repositório local com 3 commits em Conventional Commits</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Git Bash funcionando (fichas 04 e 05)</dd></div>
+                </dl>
+                <div class="tc-lesson__code">$ git add .
+$ git commit -m "feat: add gravity slider"</div>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 07</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Seu código na nuvem</h4><p class="tc-lesson__sub">O GitHub guarda uma cópia do seu repositório online: backup, vitrine e o ponto de partida do deploy.</p></div>
+                <div class="tc-lesson__num">07</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Ligar o repositório local ao GitHub e manter os dois sincronizados</dd></div>
+                  <div><dt>Entrega</dt><dd>Link do repositório + .gitignore com node_modules/</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Repositório local com commits (ficha 06)</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <!-- M04 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m4">
+            <div class="tc-trail__panelhead"><h3>Markdown e contexto</h3><p>O agente lê o que você escreve.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 08</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Escrever para gente e para máquina</h4><p class="tc-lesson__sub">Markdown é texto simples com alguns símbolos. O GitHub transforma em página bonita, e o agente lê como instrução.</p></div>
+                <div class="tc-lesson__num">08</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Dominar o Markdown do GitHub e criar o seu README de perfil</dd></div>
+                  <div><dt>Entrega</dt><dd>README de perfil publicado, com a sua cara</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Conta no GitHub (ficha 07)</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 09</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Contexto é tudo</h4><p class="tc-lesson__sub">O agente só sabe o que está escrito. Você escreve as regras e a spec, e vê a primeira simulação nascer delas.</p></div>
+                <div class="tc-lesson__num">09</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Escrever regras e testes que o agente consegue seguir</dd></div>
+                  <div><dt>Entrega</dt><dd>AGENTS.md + spec.md + bolinha caindo no navegador</dd></div>
+                  <div><dt>Precisa ter</dt><dd>OpenCode instalado e Markdown (ficha 08)</dd></div>
+                </dl>
+                <div class="tc-lesson__code"><span class="c-c">✗ "Física certa"</span>
+✓ "O movimento vem só das regras da spec, nunca desenhado à mão"</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- M05 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m5">
+            <div class="tc-trail__panelhead"><h3>Web e framework</h3><p>Por dentro da bolinha.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 10</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Raio X de uma página</h4><p class="tc-lesson__sub">Abrir o navegador por dentro, entender o que o agente escreveu e por que o Next.js organiza tudo em componentes.</p></div>
+                <div class="tc-lesson__num">10</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Usar as DevTools e reconhecer HTML, CSS, JS e componentes</dd></div>
+                  <div><dt>Entrega</dt><dd>Explicar as camadas da bolinha, apontando no código</dd></div>
+                  <div><dt>Precisa ter</dt><dd>A bolinha da aula 09 funcionando</dd></div>
+                </dl>
+                <div class="tc-lesson__code">HTML → CSS → JavaScript → tela   <span class="c-c">// estrutura, visual, vida</span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- M06 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m6">
+            <div class="tc-trail__panelhead"><h3>OpenCode na prática</h3><p>Pensar, depois construir.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 11</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Pilotando o agente</h4><p class="tc-lesson__sub">A tela, os modos plan e build, os modelos, a memória e as permissões. Pilotar bem é saber quando deixar o agente agir e quando parar, ler e corrigir.</p></div>
+                <div class="tc-lesson__num">11</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Entender modos, modelos, contexto e permissões do OpenCode</dd></div>
+                  <div><dt>Entrega</dt><dd>Leitura de revisão: um plano revisado antes do build</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Ter feito a bolinha da aula 09</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 12</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">A arte do pedido</h4><p class="tc-lesson__sub">Escrever pedidos que o agente entende de primeira, e conferir se ele fez o que você pediu.</p></div>
+                <div class="tc-lesson__num">12</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Escrever, avaliar e reaproveitar prompts</dd></div>
+                  <div><dt>Entrega</dt><dd>Um prompt reescrito com as 4 partes, testado na bolinha</dd></div>
+                  <div><dt>Precisa ter</dt><dd>OpenCode funcionando e a bolinha da aula 09</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 13</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Nasce o projeto</h4><p class="tc-lesson__sub">O projeto oficial do curso começa: o Next.js cria a base, o agente aplica as regras e você dá a cara.</p></div>
+                <div class="tc-lesson__num">13</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Criar o projeto Next.js, entender as pastas e fazer o 1º push</dd></div>
+                  <div><dt>Entrega</dt><dd>Página inicial personalizada em localhost:3000 + no GitHub</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Fichas 07, 11 e 12</dd></div>
+                </dl>
+                <div class="tc-lesson__code">$ npx create-next-app@latest simulacoes
+$ npm run dev   <span class="c-c"># http://localhost:3000</span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- M07 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m7">
+            <div class="tc-trail__panelhead"><h3>Construindo as simulações</h3><p>Quatro fenômenos, um motor comum.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 14</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Simulação 01 · Partículas</h4><p class="tc-lesson__sub">Centenas de partículas, React por dentro e uma regra de ouro para saber se a física está certa.</p></div>
+                <div class="tc-lesson__num">14</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Construir /particles em rodadas e entender o código gerado</dd></div>
+                  <div><dt>Entrega</dt><dd>specs/particles.md + /particles no GitHub, um commit por rodada</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Projeto da aula 13</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 15</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">No ar!</h4><p class="tc-lesson__sub">Publicar o site e entender o que acontece entre o git push e o link abrindo no celular de qualquer pessoa.</p></div>
+                <div class="tc-lesson__num">15</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Publicar na Vercel, entender o build e saber voltar atrás</dd></div>
+                  <div><dt>Entrega</dt><dd>Link público https://&lt;projeto&gt;.vercel.app</dd></div>
+                  <div><dt>Precisa ter</dt><dd>/particles funcionando e no GitHub</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 16</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Simulação 02 · O ar empurra</h4><p class="tc-lesson__sub">Antes de construir, organizar: o loop das partículas vira um motor que as próximas simulações reaproveitam.</p></div>
+                <div class="tc-lesson__num">16</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Refatorar com segurança e medir a pressão contando batidas</dd></div>
+                  <div><dt>Entrega</dt><dd>lib/engine.ts + /gas-pressure (rodadas 1 e 2) no ar</dd></div>
+                  <div><dt>Precisa ter</dt><dd>/particles funcionando e publicada</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 17</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Simulação 03 · Queda e lançamento</h4><p class="tc-lesson__sub">A bolinha 3D da aula 09 volta, agora com lançamento e testes automáticos: o computador confere a física a cada mudança.</p></div>
+                <div class="tc-lesson__num">17</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Levar a bolinha 3D para o Next.js e escrever testes com Vitest</dd></div>
+                  <div><dt>Entrega</dt><dd>/free-fall + lib/fall.test.ts + npm run test passando</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Motor comum da aula 16</dd></div>
+                </dl>
+                <div class="tc-lesson__code">it("after 1 s: 10 m/s and 5 m", () =&gt; {
+  expect(s.speed).toBeCloseTo(10, 1);
+});</div>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 18</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Simulação 04 · Ondas e som</h4><p class="tc-lesson__sub">Sessenta bolinhas, molas entre elas e só uma que vibra. A onda que aparece ninguém desenhou.</p></div>
+                <div class="tc-lesson__num">18</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Trabalhar com listas e vizinhos, testar relações e tocar som</dd></div>
+                  <div><dt>Entrega</dt><dd>/sound-waves + lib/waves.test.ts, tudo passando</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Motor comum e testes (aulas 16 e 17)</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 19</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">Versão 1.0</h4><p class="tc-lesson__sub">Quatro simulações viram um site de verdade: navegação, página de erro, faxina no código, README com a sua cara e a primeira versão marcada.</p></div>
+                <div class="tc-lesson__num">19</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Finalizar, revisar e documentar o projeto</dd></div>
+                  <div><dt>Entrega</dt><dd>Navegação + página inicial + README.md + tag v1.0</dd></div>
+                  <div><dt>Precisa ter</dt><dd>As 4 rotas funcionando</dd></div>
+                </dl>
+                <div class="tc-lesson__code">$ git tag v1.0 &amp;&amp; git push --tags</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- M08 -->
+          <div class="tc-trail__panel" role="tabpanel" data-tc-panel="m8">
+            <div class="tc-trail__panelhead"><h3>TCC: a sua modelagem</h3><p>Agora quem decide é você.</p></div>
+            <article class="tc-lesson">
+              <div class="tc-lesson__bar"><span>&gt;_ Tupinicode / Simulações Web</span><span>Ficha da aula 20</span></div>
+              <div class="tc-lesson__body">
+                <div><h4 class="tc-lesson__title">TCC · A sua modelagem</h4><p class="tc-lesson__sub">O fenômeno, as regras, os testes e os prompts são seus. O professor tira dúvidas; o resultado é seu.</p></div>
+                <div class="tc-lesson__num">20</div>
+                <dl class="tc-lesson__meta">
+                  <div><dt>Você vai</dt><dd>Escolher, planejar e construir a sua simulação do zero</dd></div>
+                  <div><dt>Entrega</dt><dd>Link do repositório + link da Vercel</dd></div>
+                  <div><dt>Precisa ter</dt><dd>Tudo que você fez no curso</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SIMULAÇÕES ============================== -->
+  <section class="tc-section" id="simulacoes" style="padding-top:40px">
+    <div class="tc-container">
+      <div class="tc-section__head">
+        <span class="tc-eyebrow tc-reveal">O que você vai construir</span>
+        <h2 class="tc-section__title tc-reveal">Quatro fenômenos. <em>Nenhum</em> desenhado à mão.</h2>
+        <p class="tc-section__lead tc-reveal">Tudo o que se mexe abaixo vem só de regras simples, rodando dezenas de vezes por segundo. É exatamente assim que as suas simulações vão funcionar.</p>
+      </div>
+
+      <div class="tc-sims">
+        <article class="tc-sim tc-reveal">
+          <div class="tc-sim__screen"><span class="tc-sim__route">/particles</span><canvas class="tc-sim__canvas" data-tc-sim="particles" aria-hidden="true"></canvas></div>
+          <div class="tc-sim__body">
+            <span class="tc-sim__tag">Simulação 01 · Química</span>
+            <h3 class="tc-sim__title">Partículas em movimento</h3>
+            <p class="tc-sim__text">Partículas que se atraem de perto e se agitam com o calor. Sólido, líquido e gás aparecem sozinhos.</p>
+            <div class="tc-sim__chips"><span class="tc-chip">estados da matéria</span><span class="tc-chip">React</span><span class="tc-chip">lib/ × components/</span></div>
+          </div>
+        </article>
+
+        <article class="tc-sim tc-reveal" style="--d:.08s">
+          <div class="tc-sim__screen"><span class="tc-sim__route">/gas-pressure</span><canvas class="tc-sim__canvas" data-tc-sim="gas" aria-hidden="true"></canvas></div>
+          <div class="tc-sim__body">
+            <span class="tc-sim__tag">Simulação 02 · Física</span>
+            <h3 class="tc-sim__title">O ar empurra</h3>
+            <p class="tc-sim__text">A pressão é medida contando as batidas das moléculas na parede. Aperte o pistão e veja o número subir.</p>
+            <div class="tc-sim__chips"><span class="tc-chip">pressão</span><span class="tc-chip">refatoração</span><span class="tc-chip">motor comum</span></div>
+          </div>
+        </article>
+
+        <article class="tc-sim tc-reveal">
+          <div class="tc-sim__screen"><span class="tc-sim__route">/free-fall</span><canvas class="tc-sim__canvas" data-tc-sim="fall" aria-hidden="true"></canvas></div>
+          <div class="tc-sim__body">
+            <span class="tc-sim__tag">Simulação 03 · Física</span>
+            <h3 class="tc-sim__title">Queda e lançamento</h3>
+            <p class="tc-sim__text">Gravidade, ângulo e velocidade inicial. E testes automáticos que conferem a física a cada mudança no código.</p>
+            <div class="tc-sim__chips"><span class="tc-chip">gravidade</span><span class="tc-chip">Vitest</span><span class="tc-chip">toBeCloseTo</span></div>
+          </div>
+        </article>
+
+        <article class="tc-sim tc-reveal" style="--d:.08s">
+          <div class="tc-sim__screen"><span class="tc-sim__route">/sound-waves</span><canvas class="tc-sim__canvas" data-tc-sim="waves" aria-hidden="true"></canvas></div>
+          <div class="tc-sim__body">
+            <span class="tc-sim__tag">Simulação 04 · Física</span>
+            <h3 class="tc-sim__title">Ondas e som</h3>
+            <p class="tc-sim__text">Sessenta bolinhas ligadas por molas. Só a primeira vibra, e a onda que atravessa a fileira ninguém programou.</p>
+            <div class="tc-sim__chips"><span class="tc-chip">ondas</span><span class="tc-chip">vizinhos numa lista</span><span class="tc-chip">F = k × x</span></div>
+          </div>
+        </article>
+
+        <article class="tc-tcc tc-reveal">
+          <div class="tc-tcc__body">
+            <span class="tc-eyebrow" style="color:var(--tc-orange)">Aula 20 · TCC</span>
+            <h3 class="tc-tcc__title">E a quinta simulação é sua</h3>
+            <ul class="tc-tcc__list">
+              <li>Você escolhe o fenômeno e escreve a spec</li>
+              <li>Você define as regras, os testes e os prompts</li>
+              <li>Não precisa de aprovação para começar nem para seguir</li>
+              <li>Entrega: link do repositório + link no ar</li>
+            </ul>
+          </div>
+          <aside class="tc-tcc__aside">
+            <h4>O TESTE DOS 4 SINS</h4>
+            <div class="tc-q"><b>?</b>Dá para ver o fenômeno acontecendo na tela?</div>
+            <div class="tc-q"><b>?</b>Cabe em poucas regras (3 a 5)?</div>
+            <div class="tc-q"><b>?</b>Consigo escrever 4 testes com números ou comparações?</div>
+            <div class="tc-q"><b>?</b>Posso reaproveitar o motor, a gravidade ou as molas do curso?</div>
+          </aside>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== AGENTE ============================== -->
+  <section class="tc-section tc-cycle" id="agente">
+    <div class="tc-container">
+      <div class="tc-section__head">
+        <span class="tc-eyebrow tc-reveal">Fundamentos de IA</span>
+        <h2 class="tc-section__title tc-reveal">Não é copiar e colar do chat. É <em>pilotar um agente</em>.</h2>
+        <p class="tc-section__lead tc-reveal">O aluno deixa de só usar a ferramenta: entende o que ela faz bem, onde erra e escreve o contexto para ela não precisar adivinhar.</p>
+      </div>
+      <div class="tc-vs">
+        <div class="tc-vs__card tc-reveal">
+          <h3>Chat de IA</h3>
+          <dl class="tc-vs__rows">
+            <div><dt>Onde vive</dt><dd>Numa página da internet</dd></div>
+            <div><dt>Enxerga</dt><dd>Só o que você cola na conversa</dd></div>
+            <div><dt>Faz</dt><dd>Responde com texto</dd></div>
+            <div><dt>Com código</dt><dd>Você copia, cola e testa à mão</dd></div>
+          </dl>
+        </div>
+        <div class="tc-vs__card tc-vs__card--agent tc-reveal" style="--d:.08s">
+          <h3>&gt;_ Agente (OpenCode)</h3>
+          <dl class="tc-vs__rows">
+            <div><dt>Onde vive</dt><dd>No terminal, dentro da pasta do projeto</dd></div>
+            <div><dt>Enxerga</dt><dd>Os arquivos do projeto</dd></div>
+            <div><dt>Faz</dt><dd>Cria e edita arquivos, roda comandos</dd></div>
+            <div><dt>Com código</dt><dd>Escreve, roda, lê o erro e corrige no próprio projeto</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="tc-files">
+        <div class="tc-file tc-reveal"><code>AGENTS.md</code><p>As regras: o que o agente deve e não deve fazer no projeto.</p></div>
+        <div class="tc-file tc-reveal" style="--d:.08s"><code>spec.md</code><p>O que construir: as seis seções da modelagem de cada fenômeno.</p></div>
+        <div class="tc-file tc-reveal" style="--d:.16s"><code>skills/</code><p>Como fazer cada tipo de tarefa, sempre do mesmo jeito.</p></div>
+      </div>
+      <div class="tc-callout tc-callout--orange tc-reveal" style="max-width:860px">
+        <span class="tc-callout__tag">ONDE A IA ERRA</span>
+        <p>Ela inventa com confiança quando falta informação, e pode errar a física com a simulação "funcionando" do mesmo jeito. Por isso o curso tem specs para ela não adivinhar, <strong>testes para conferir a física</strong> e commits para voltar atrás.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== PROMPT ============================== -->
+  <section class="tc-section" id="prompt">
+    <div class="tc-container tc-prompt">
+      <div>
+        <span class="tc-eyebrow tc-reveal">Aula 12 · A arte do pedido</span>
+        <h2 class="tc-section__title tc-reveal">4 partes. <em>1 tarefa.</em></h2>
+        <p class="tc-section__lead tc-reveal">"Me vê um lanche gostoso" pode virar qualquer coisa. "Um X-burguer sem cebola, para viagem" chega certo. Com o agente é igual: quanto mais claro o pedido, menos ele inventa.</p>
+        <div class="tc-prompt__parts" data-tc-parts>
+          <div class="tc-part tc-reveal"><b>1</b><div><h4>## Context</h4><p>O que já existe e o que ler primeiro</p></div></div>
+          <div class="tc-part tc-reveal" style="--d:.06s"><b>2</b><div><h4>## Goal</h4><p>UMA tarefa, começando com um verbo</p></div></div>
+          <div class="tc-part tc-reveal" style="--d:.12s"><b>3</b><div><h4>## Constraints</h4><p>O que não pode mudar</p></div></div>
+          <div class="tc-part tc-reveal" style="--d:.18s"><b>4</b><div><h4>## Done when</h4><p>Itens que dá para conferir, com números</p></div></div>
+        </div>
+      </div>
+      <div class="tc-reveal" style="--d:.1s">
+        <div class="tc-term">
+          <div class="tc-term__bar"><i></i><i></i><i></i><span>prompt.md · opencode › plan</span></div>
+          <div class="tc-term__body" style="min-height:360px" data-tc-prompt aria-label="Exemplo de prompt em quatro partes"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== RESULTADO ============================== -->
+  <section class="tc-section tc-cycle" id="resultado">
+    <div class="tc-container tc-result">
+      <div class="tc-reveal">
+        <div class="tc-browser">
+          <div class="tc-browser__bar"><i></i><i></i><i></i><div class="tc-browser__url">https://<b>seu-projeto</b>.vercel.app</div></div>
+          <div class="tc-browser__page">
+            <div class="tc-browser__nav"><span class="is-on">/</span><span>/particles</span><span>/gas-pressure</span><span>/free-fall</span><span>/sound-waves</span></div>
+            <div class="tc-browser__grid">
+              <div class="tc-browser__tile"><canvas data-tc-sim="particles" data-tc-mini aria-hidden="true"></canvas></div>
+              <div class="tc-browser__tile"><canvas data-tc-sim="gas" data-tc-mini aria-hidden="true"></canvas></div>
+              <div class="tc-browser__tile"><canvas data-tc-sim="fall" data-tc-mini aria-hidden="true"></canvas></div>
+              <div class="tc-browser__tile"><canvas data-tc-sim="waves" data-tc-mini aria-hidden="true"></canvas></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="tc-eyebrow tc-reveal">No fim do curso</span>
+        <h2 class="tc-section__title tc-reveal">Um site <em>no ar</em>, feito por você, que você sabe explicar</h2>
+        <ul class="tc-checklist">
+          <li class="tc-reveal"><div><strong>Um link público</strong><span>Que abre no celular de qualquer pessoa: família, escola, amigos.</span></div></li>
+          <li class="tc-reveal" style="--d:.06s"><div><strong>Um repositório no GitHub</strong><span>Com histórico de commits, README com a sua cara e a tag v1.0.</span></div></li>
+          <li class="tc-reveal" style="--d:.12s"><div><strong>Quatro simulações + o seu TCC</strong><span>Com a física conferida por testes automáticos.</span></div></li>
+          <li class="tc-reveal" style="--d:.18s"><div><strong>Um jeito de pensar</strong><span>Modelar, escrever o pedido, revisar o plano e conferir o resultado.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== PARA QUEM ============================== -->
+  <section class="tc-section" id="para-quem">
+    <div class="tc-container">
+      <div class="tc-section__head">
+        <span class="tc-eyebrow tc-reveal">Para quem é</span>
+        <h2 class="tc-section__title tc-reveal">Feito para quem tem <em>curiosidade</em>. Só isso.</h2>
+      </div>
+      <div class="tc-who">
+        <div class="tc-who__card tc-reveal"><div class="tc-who__icon">EF2</div><h3>Ensino Fundamental II</h3><p>Pensado para estudantes do 6º ao 9º ano, sem experiência prévia em programação.</p></div>
+        <div class="tc-who__card tc-reveal" style="--d:.06s"><div class="tc-who__icon">&gt;_</div><h3>Um computador Windows</h3><p>Com Git Bash, VS Code, Node e OpenCode, instalados juntos na aula 04.</p></div>
+        <div class="tc-who__card tc-reveal" style="--d:.12s"><div class="tc-who__icon">R$0</div><h3>Nenhuma assinatura</h3><p>O OpenCode é open source e já vem com modelos gratuitos. Sem conta de IA, sem chave de API.</p></div>
+        <div class="tc-who__card tc-reveal" style="--d:.18s"><div class="tc-who__icon">✿</div><h3>Física e química de verdade</h3><p>Cada simulação parte de uma teoria e é conferida por testes, não pelo "parece certo".</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FAQ ============================== -->
+  <section class="tc-section tc-cycle" id="faq">
+    <div class="tc-container">
+      <div class="tc-section__head">
+        <span class="tc-eyebrow tc-reveal">Dúvidas</span>
+        <h2 class="tc-section__title tc-reveal">Perguntas frequentes</h2>
+      </div>
+      <div class="tc-faq">
+        <details class="tc-reveal"><summary>Precisa saber programar antes?</summary><p>Não. A primeira aula pede só curiosidade, e o terminal, o Git e o Markdown são ensinados do zero antes de qualquer simulação.</p></details>
+        <details class="tc-reveal"><summary>Se a IA escreve o código, o aluno aprende o quê?</summary><p>A modelar o fenômeno, escrever regras e specs claras, revisar o plano do agente, ler o código gerado e conferir a física com testes. A aula 10 abre o navegador por dentro para explicar cada camada da página.</p></details>
+        <details class="tc-reveal"><summary>Tem algum custo com ferramentas?</summary><p>Não. Git, VS Code, Node.js, OpenCode (com modelos gratuitos), GitHub e Vercel são usados nos planos gratuitos.</p></details>
+        <details class="tc-reveal"><summary>Funciona em Mac ou Linux?</summary><p>O curso é guiado em Windows com Git Bash. Os comandos do terminal são os mesmos de Mac e Linux, mas os passos de instalação das fichas são escritos para Windows.</p></details>
+        <details class="tc-reveal"><summary>O que o aluno leva no final?</summary><p>Um repositório público no GitHub e um site publicado na Vercel com quatro simulações e o TCC, além das 20 fichas e do Material de Apoio.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CTA ============================== -->
+  <section class="tc-cta" id="inscricao">
+    <div class="tc-bg-grid"></div>
+    <div class="tc-cta__inner">
+      <img class="tc-cta__logo tc-reveal" src="assets/img/tupinicode-icon.png" alt="">
+      <h2 class="tc-cta__title tc-reveal">Programação para<br><span class="tc-hl">grandes ideias</span><span class="tc-cursor"></span></h2>
+      <p class="tc-cta__lead tc-reveal">Aprender. Explorar. Construir. Garanta a vaga e comece pela aula 01: modelar o mundo.</p>
+      <div class="tc-hero__ctas tc-reveal">
+        <!-- TODO: trocar href pelo link real de inscrição -->
+        <a class="tc-btn tc-btn--primary" href="#"><span class="tc-btn__prompt">&gt;_</span> Quero me inscrever <span class="tc-btn__arrow">→</span></a>
+        <a class="tc-btn tc-btn--ghost" href="#trilha">Rever a trilha</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="tc-footer">
+    <div class="tc-container tc-footer__inner">
+      <div class="tc-footer__brand">
+        <img src="assets/img/tupinicode-icon.png" alt="">
+        <div><div class="tc-wordmark" style="font-size:18px">TUPINI<b>CODE</b></div><div class="tc-footer__motto">Aprender. Explorar. Construir.</div></div>
+      </div>
+      <div class="tc-signature">
+        <img src="assets/img/granjeando-signature.png" alt="Granjeando Talentos">
+        <span>Uma iniciativa <b>Granjeando Talentos</b> Signature</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- WordPress: trocar por wp_enqueue_script(..., ['strategy' => 'defer']) -->
+<script src="assets/js/tupinicode.js" defer></script>
+</body>
+</html>
